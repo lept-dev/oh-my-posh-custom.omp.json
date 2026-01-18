@@ -1,0 +1,39 @@
+{
+    "version": 4,
+    "final_space": true,
+    "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+    "blocks": [
+        {
+            "type": "prompt",
+            "alignment": "left",
+            "segments": [
+                {
+                    "style": "plain",
+                    "type": "session",
+                    "foreground": "#50FA7B",
+                    "template": "{{ .UserName }}@{{ .HostName }}"
+                },
+                {
+                    "style": "plain",
+                    "type": "path",
+                    "foreground": "#F1FA8C",
+                    "template": " {{ .Path }}",
+                    "options": {
+                        "style": "folder"
+                    }
+                },
+                {
+                    "style": "plain",
+                    "type": "git",
+                    "foreground": "#FF5555",
+                    "template": " ({{ .HEAD }})"
+                },
+                {
+                    "style": "plain",
+                    "type": "text",
+                    "template": " $"
+                }
+            ]
+        }
+    ]
+}
